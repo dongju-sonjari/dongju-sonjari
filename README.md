@@ -12,10 +12,10 @@ My rule: if I can't measure it, I don't claim it.
 
 ## Drones first / 드론에서 시작했습니다
 Since mid-2024 I've been building software for agricultural spraying drones at Alture.
-I wrote the ground control station and the onboard software myself — about 56,000 lines of Python — and flew it on a real aircraft 16 times.
+I wrote the ground control station and the onboard software myself — and flew it on a real aircraft times.
 
 2024년 중반부터 알튜어에서 농업 방제 드론 소프트웨어를 만들고 있습니다.
-지상국과 기체 탑재 소프트웨어를 직접 짰고(파이썬 약 5.6만 줄), 실기체로 16번 비행했습니다.
+지상국과 기체 탑재 소프트웨어를 직접 짰고, 실기체로 실증하며 비행했습니다.
 
 - Spray paths from public farmland parcel data, with rivers and levees cut out
   공공 팜맵 · 필지 데이터로 하천 · 둑을 뺀 방제 경로 자동 생성
